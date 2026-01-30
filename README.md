@@ -248,7 +248,7 @@ Remplacer les URLs Unsplash par vos propres images :
 
 Pour toute question ou suggestion :
 - Email : support@tvsm.ci
-- Téléphone : +225 07 00 00 00 00
+- Téléphone : +225 07 88 11 83 90
 
 ## 📄 Licence
 
