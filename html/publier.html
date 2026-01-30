@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publier une annonce - TVSM</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo"><i class="fas fa-home"></i><span>TVSM</span></div>
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="acheter.html" class="nav-link">Acheter</a>
+                    <a href="louer.html" class="nav-link">Louer</a>
+                    <a href="carte.html" class="nav-link">Carte</a>
+                    <a href="publier.html" class="nav-link btn-publish active"><i class="fas fa-plus-circle"></i> Publier</a>
+                    <a href="messagerie.html" class="nav-link"><i class="fas fa-envelope"></i><span class="notification-badge">3</span></a>
+                    <a href="profil.html" class="nav-link"><i class="fas fa-user-circle"></i></a>
+                </nav>
+                <button class="burger-menu" id="burgerMenu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <nav class="nav-mobile" id="mobileNav">
+            <a href="index.html" class="mobile-link"><i class="fas fa-home"></i> Accueil</a>
+            <a href="acheter.html" class="mobile-link"><i class="fas fa-shopping-cart"></i> Acheter</a>
+            <a href="louer.html" class="mobile-link"><i class="fas fa-key"></i> Louer</a>
+            <a href="carte.html" class="mobile-link"><i class="fas fa-map-marked-alt"></i> Carte</a>
+            <a href="publier.html" class="mobile-link"><i class="fas fa-plus-circle"></i> Publier une annonce</a>
+            <a href="messagerie.html" class="mobile-link"><i class="fas fa-envelope"></i> Messages <span class="badge-mobile">3</span></a>
+            <a href="profil.html" class="mobile-link"><i class="fas fa-user-circle"></i> Mon profil</a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-plus-circle"></i> Publier une annonce</h1>
+            <p>Vendez ou louez votre bien en quelques minutes</p>
+        </div>
+    </section>
+
+    <section class="publish-section">
+        <div class="container">
+            <div class="publish-layout">
+                <div class="publish-form">
+                    <div class="form-step active" data-step="1">
+                        <h2>Étape 1: Type de bien et transaction</h2>
+                        <div class="form-group">
+                            <label>Vous êtes <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <label class="radio-card"><input type="radio" name="user-type" value="proprietaire" checked><div><i class="fas fa-user"></i><strong>Propriétaire</strong><p>Particulier</p></div></label>
+                                <label class="radio-card"><input type="radio" name="user-type" value="agence"><div><i class="fas fa-building"></i><strong>Agence</strong><p>Professionnel</p></div></label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Type de transaction <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <label class="radio-card"><input type="radio" name="action" value="vente" checked><div><i class="fas fa-shopping-cart"></i><strong>Vente</strong></div></label>
+                                <label class="radio-card"><input type="radio" name="action" value="location"><div><i class="fas fa-key"></i><strong>Location</strong></div></label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Type de bien <span class="required">*</span></label>
+                            <select class="input-select" required>
+                                <option value="">Sélectionner</option>
+                                <option value="maison">🏠 Maison</option>
+                                <option value="appartement">🏢 Appartement</option>
+                                <option value="terrain">🌍 Terrain</option>
+                                <option value="immeuble">🏬 Immeuble</option>
+                                <option value="villa">🏘️ Villa</option>
+                                <option value="studio">🛏️ Studio</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary" onclick="nextStep(2)">Suivant <i class="fas fa-arrow-right"></i></button>
+                    </div>
+
+                    <div class="form-step" data-step="2">
+                        <h2>Étape 2: Caractéristiques du bien</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Prix (FCFA) <span class="required">*</span></label>
+                                <input type="number" class="input-text" placeholder="Ex: 50000000" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Surface (m²) <span class="required">*</span></label>
+                                <input type="number" class="input-text" placeholder="Ex: 150" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre de chambres</label>
+                                <select class="input-select">
+                                    <option value="">Sélectionner</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Salles de bain</label>
+                                <select class="input-select">
+                                    <option value="">Sélectionner</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>État du bien</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label"><input type="checkbox" name="etat" value="neuf"><span>Neuf</span></label>
+                                <label class="checkbox-label"><input type="checkbox" name="etat" value="renove"><span>Rénové</span></label>
+                                <label class="checkbox-label"><input type="checkbox" name="etat" value="bon"><span>Bon état</span></label>
+                                <label class="checkbox-label"><input type="checkbox" name="etat" value="meuble"><span>Meublé</span></label>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn btn-outline" onclick="nextStep(1)"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button class="btn btn-primary" onclick="nextStep(3)">Suivant <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="form-step" data-step="3">
+                        <h2>Étape 3: Localisation</h2>
+                        <div class="form-group">
+                            <label>Ville <span class="required">*</span></label>
+                            <select class="input-select" required>
+                                <option value="">Sélectionner une ville</option>
+                                <option value="abidjan">Abidjan</option>
+                                <option value="bouake">Bouaké</option>
+                                <option value="yamoussoukro">Yamoussoukro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Commune/Quartier <span class="required">*</span></label>
+                            <input type="text" class="input-text" placeholder="Ex: Cocody" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Adresse précise</label>
+                            <input type="text" class="input-text" placeholder="Rue, numéro...">
+                            <small>L'adresse exacte ne sera visible qu'après contact</small>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn btn-outline" onclick="nextStep(2)"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button class="btn btn-primary" onclick="nextStep(4)">Suivant <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="form-step" data-step="4">
+                        <h2>Étape 4: Photos et description</h2>
+                        <div class="form-group">
+                            <label>Photos du bien <span class="required">*</span></label>
+                            <div class="upload-zone">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <p>Cliquez ou glissez vos photos ici</p>
+                                <small>Minimum 3 photos - Format JPG, PNG (Max 5MB chacune)</small>
+                                <input type="file" id="photoUpload" multiple accept="image/*" hidden>
+                            </div>
+                            <div class="preview-grid" id="photoPreview"></div>
+                        </div>
+                        <div class="form-group">
+                            <label>Titre de l'annonce <span class="required">*</span></label>
+                            <input type="text" class="input-text" placeholder="Ex: Belle villa moderne à Cocody" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Description détaillée <span class="required">*</span></label>
+                            <textarea class="input-textarea" rows="6" placeholder="Décrivez votre bien: équipements, proximités, avantages..." required></textarea>
+                            <small>Minimum 50 caractères</small>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn btn-outline" onclick="nextStep(3)"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button class="btn btn-primary" onclick="nextStep(5)">Suivant <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="form-step" data-step="5">
+                        <h2>Étape 5: Contact et validation</h2>
+                        <div class="form-group">
+                            <label>Téléphone <span class="required">*</span></label>
+                            <input type="tel" class="input-text" placeholder="+225 07 00 00 00 00" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" class="input-text" placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label terms">
+                                <input type="checkbox" required>
+                                <span>J'accepte les <a href="#">conditions d'utilisation</a> et certifie que les informations sont exactes</span>
+                            </label>
+                        </div>
+                        <div class="submit-info">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Votre annonce sera vérifiée par notre équipe avant publication (24-48h)</p>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn btn-outline" onclick="nextStep(4)"><i class="fas fa-arrow-left"></i> Précédent</button>
+                            <button type="submit" class="btn btn-success"><i class="fas fa-check-circle"></i> Publier l'annonce</button>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="publish-sidebar">
+                    <div class="progress-card">
+                        <h3>Progression</h3>
+                        <div class="progress-steps">
+                            <div class="progress-step active" data-target="1"><div class="step-number">1</div><span>Type de bien</span></div>
+                            <div class="progress-step" data-target="2"><div class="step-number">2</div><span>Caractéristiques</span></div>
+                            <div class="progress-step" data-target="3"><div class="step-number">3</div><span>Localisation</span></div>
+                            <div class="progress-step" data-target="4"><div class="step-number">4</div><span>Photos</span></div>
+                            <div class="progress-step" data-target="5"><div class="step-number">5</div><span>Validation</span></div>
+                        </div>
+                    </div>
+                    <div class="tips-card">
+                        <h3><i class="fas fa-lightbulb"></i> Conseils</h3>
+                        <ul>
+                            <li>Ajoutez au minimum 5 photos de qualité</li>
+                            <li>Soyez précis dans la description</li>
+                            <li>Indiquez le prix réel</li>
+                            <li>Vérifiez vos informations de contact</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo"><i class="fas fa-home"></i><span>TVSM</span></div>
+                    <p class="footer-slogan">L'immobilier en toute confiance</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="acheter.html">Acheter</a></li>
+                        <li><a href="louer.html">Louer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@tvsm.ci</li>
+                        <li><i class="fas fa-phone"></i> +225 07 00 00 00 00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVSM - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function nextStep(step) {
+            document.querySelectorAll('.form-step').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.progress-step').forEach(s => s.classList.remove('active'));
+            document.querySelector(`.form-step[data-step="${step}"]`).classList.add('active');
+            document.querySelector(`.progress-step[data-target="${step}"]`).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

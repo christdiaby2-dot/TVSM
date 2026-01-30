@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Détail de l'annonce - Villa moderne à Cocody">
+    <title>Villa moderne à Cocody - TVSM</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>TVSM</span>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="acheter.html" class="nav-link">Acheter</a>
+                    <a href="louer.html" class="nav-link">Louer</a>
+                    <a href="carte.html" class="nav-link">Carte</a>
+                    <a href="publier.html" class="nav-link btn-publish">
+                        <i class="fas fa-plus-circle"></i> Publier
+                    </a>
+                    <a href="messagerie.html" class="nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span class="notification-badge">3</span>
+                    </a>
+                    <a href="profil.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                    </a>
+                </nav>
+
+                <button class="burger-menu" id="burgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <nav class="nav-mobile" id="mobileNav">
+            <a href="index.html" class="mobile-link">
+                <i class="fas fa-home"></i> Accueil
+            </a>
+            <a href="acheter.html" class="mobile-link">
+                <i class="fas fa-shopping-cart"></i> Acheter
+            </a>
+            <a href="louer.html" class="mobile-link">
+                <i class="fas fa-key"></i> Louer
+            </a>
+            <a href="carte.html" class="mobile-link">
+                <i class="fas fa-map-marked-alt"></i> Carte
+            </a>
+            <a href="publier.html" class="mobile-link">
+                <i class="fas fa-plus-circle"></i> Publier une annonce
+            </a>
+            <a href="messagerie.html" class="mobile-link">
+                <i class="fas fa-envelope"></i> Messages <span class="badge-mobile">3</span>
+            </a>
+            <a href="profil.html" class="mobile-link">
+                <i class="fas fa-user-circle"></i> Mon profil
+            </a>
+            <a href="#" class="mobile-link">
+                <i class="fas fa-headset"></i> Support
+            </a>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Accueil</a> 
+            <i class="fas fa-chevron-right"></i>
+            <a href="acheter.html">Acheter</a>
+            <i class="fas fa-chevron-right"></i>
+            <span>Villa moderne à Cocody</span>
+        </div>
+    </div>
+
+    <!-- DÉTAIL ANNONCE -->
+    <section class="detail-section">
+        <div class="container">
+            <!-- GALERIE PHOTOS -->
+            <div class="detail-gallery">
+                <div class="main-image">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200" alt="Villa moderne" id="mainImage">
+                    <button class="btn-favorite-detail">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="gallery-nav">
+                        <button class="gallery-prev"><i class="fas fa-chevron-left"></i></button>
+                        <button class="gallery-next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="thumbnail-grid">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=300" alt="Photo 1" class="thumbnail active">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=300" alt="Photo 2" class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300" alt="Photo 3" class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300" alt="Photo 4" class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=300" alt="Photo 5" class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=300" alt="Photo 6" class="thumbnail">
+                </div>
+            </div>
+
+            <div class="detail-content-layout">
+                <!-- CONTENU PRINCIPAL -->
+                <div class="detail-main">
+                    <!-- HEADER -->
+                    <div class="detail-header">
+                        <div class="detail-type">
+                            <span class="type-badge">🏠 Maison</span>
+                            <span class="action-badge vente">Vente</span>
+                            <span class="verified-badge"><i class="fas fa-shield-alt"></i> Vérifié</span>
+                        </div>
+                        <h1 class="detail-title">Villa moderne à Cocody</h1>
+                        <div class="detail-location-price">
+                            <div class="detail-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Cocody, Abidjan, Côte d'Ivoire
+                            </div>
+                            <div class="detail-price">85 000 000 FCFA</div>
+                        </div>
+                    </div>
+
+                    <!-- CARACTÉRISTIQUES -->
+                    <div class="detail-features">
+                        <div class="feature-item">
+                            <i class="fas fa-bed"></i>
+                            <div>
+                                <strong>4</strong>
+                                <span>Chambres</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-bath"></i>
+                            <div>
+                                <strong>3</strong>
+                                <span>Salles de bain</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <div>
+                                <strong>250m²</strong>
+                                <span>Surface</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-car"></i>
+                            <div>
+                                <strong>2</strong>
+                                <span>Parking</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DESCRIPTION -->
+                    <div class="detail-description">
+                        <h2>Description</h2>
+                        <p>Magnifique villa moderne située dans le prestigieux quartier de Cocody. Cette propriété d'exception offre un cadre de vie luxueux et confortable, parfait pour une famille.</p>
+                        
+                        <p>La villa dispose de 4 chambres spacieuses dont une suite parentale avec dressing et salle de bain privative. Les espaces de vie généreux comprennent un grand salon, une salle à manger, et une cuisine américaine entièrement équipée avec des appareils de haute qualité.</p>
+                        
+                        <p>À l'extérieur, profitez d'un magnifique jardin paysagé, d'une terrasse couverte idéale pour vos moments de détente, et d'un parking pouvant accueillir 2 véhicules.</p>
+                        
+                        <h3>Équipements et commodités</h3>
+                        <ul class="amenities-list">
+                            <li><i class="fas fa-check-circle"></i> Climatisation dans toutes les pièces</li>
+                            <li><i class="fas fa-check-circle"></i> Cuisine équipée moderne</li>
+                            <li><i class="fas fa-check-circle"></i> Jardin paysagé</li>
+                            <li><i class="fas fa-check-circle"></i> Terrasse couverte</li>
+                            <li><i class="fas fa-check-circle"></i> Portail électrique</li>
+                            <li><i class="fas fa-check-circle"></i> Système de sécurité</li>
+                            <li><i class="fas fa-check-circle"></i> Eau courante et électricité</li>
+                            <li><i class="fas fa-check-circle"></i> Internet haut débit</li>
+                        </ul>
+
+                        <h3>Quartier et proximités</h3>
+                        <p>Situé dans l'un des quartiers les plus recherchés d'Abidjan, à proximité de:</p>
+                        <ul class="amenities-list">
+                            <li><i class="fas fa-map-marker-alt"></i> Écoles internationales (5 min)</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Centres commerciaux (10 min)</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Hôpitaux et cliniques (8 min)</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Restaurants et loisirs (5 min)</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Accès rapide aux principales voies</li>
+                        </ul>
+                    </div>
+
+                    <!-- CARTE -->
+                    <div class="detail-map">
+                        <h2>Localisation</h2>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>Carte interactive - Cocody, Abidjan</p>
+                            <small>Quartier précis visible après contact</small>
+                        </div>
+                    </div>
+
+                    <!-- ANNONCES SIMILAIRES -->
+                    <div class="similar-listings">
+                        <h2>Annonces similaires</h2>
+                        <div class="similar-grid">
+                            <article class="listing-card-small">
+                                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=300" alt="Annonce similaire">
+                                <div class="card-small-content">
+                                    <h4>Villa contemporaine</h4>
+                                    <p class="card-small-location"><i class="fas fa-map-marker-alt"></i> Cocody</p>
+                                    <p class="card-small-price">75 000 000 FCFA</p>
+                                </div>
+                            </article>
+                            <article class="listing-card-small">
+                                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=300" alt="Annonce similaire">
+                                <div class="card-small-content">
+                                    <h4>Maison moderne 4 chambres</h4>
+                                    <p class="card-small-location"><i class="fas fa-map-marker-alt"></i> Riviera</p>
+                                    <p class="card-small-price">90 000 000 FCFA</p>
+                                </div>
+                            </article>
+                            <article class="listing-card-small">
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300" alt="Annonce similaire">
+                                <div class="card-small-content">
+                                    <h4>Belle propriété familiale</h4>
+                                    <p class="card-small-location"><i class="fas fa-map-marker-alt"></i> Cocody</p>
+                                    <p class="card-small-price">82 000 000 FCFA</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDEBAR -->
+                <aside class="detail-sidebar">
+                    <!-- CONTACT -->
+                    <div class="contact-card">
+                        <h3>Contacter le propriétaire</h3>
+                        <div class="seller-info">
+                            <div class="seller-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="seller-details">
+                                <strong>Koné Amadou</strong>
+                                <span>Propriétaire vérifié ✅</span>
+                                <div class="seller-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(12 avis)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="messagerie.html" class="btn btn-primary btn-full">
+                            <i class="fas fa-envelope"></i> Envoyer un message
+                        </a>
+                        <a href="tel:+22507000000" class="btn btn-outline btn-full">
+                            <i class="fas fa-phone"></i> Appeler maintenant
+                        </a>
+                        <button class="btn btn-outline btn-full">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </button>
+                    </div>
+
+                    <!-- INFOS COMPLÉMENTAIRES -->
+                    <div class="info-card">
+                        <h3>Informations complémentaires</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Référence</span>
+                                <span class="info-value">#TVSM-00547</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Publié le</span>
+                                <span class="info-value">15 Janvier 2026</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Type de bien</span>
+                                <span class="info-value">Maison</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Transaction</span>
+                                <span class="info-value">Vente</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">État</span>
+                                <span class="info-value">Excellent</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Titre foncier</span>
+                                <span class="info-value">Oui</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PARTAGE -->
+                    <div class="share-card">
+                        <h3>Partager cette annonce</h3>
+                        <div class="share-buttons">
+                            <button class="share-btn facebook">
+                                <i class="fab fa-facebook"></i>
+                            </button>
+                            <button class="share-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </button>
+                            <button class="share-btn twitter">
+                                <i class="fab fa-twitter"></i>
+                            </button>
+                            <button class="share-btn copy">
+                                <i class="fas fa-link"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SIGNALER -->
+                    <div class="report-card">
+                        <button class="btn-report">
+                            <i class="fas fa-flag"></i> Signaler cette annonce
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-home"></i>
+                        <span>TVSM</span>
+                    </div>
+                    <p class="footer-slogan">L'immobilier en toute confiance</p>
+                    <p class="footer-description">Plateforme immobilière pensée pour la Côte d'Ivoire</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="acheter.html">Acheter</a></li>
+                        <li><a href="louer.html">Louer</a></li>
+                        <li><a href="publier.html">Publier une annonce</a></li>
+                        <li><a href="carte.html">Carte des biens</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>À propos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous ?</a></li>
+                        <li><a href="#">Notre mission</a></li>
+                        <li><a href="#">Sécurité & confiance</a></li>
+                        <li><a href="#">Devenir partenaire</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Règles de publication</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@tvsm.ci</li>
+                        <li><i class="fas fa-phone"></i> +225 07 00 00 00 00</li>
+                        <li><i class="fas fa-clock"></i> Lun-Sam: 8h-18h</li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVSM - Tous droits réservés | Annonces vérifiées 🛡️</p>
+                <div class="footer-badges">
+                    <span class="badge-ci">🇨🇮 Fait en Côte d'Ivoire</span>
+                    <span class="badge-africa">🌍 Bientôt en Afrique</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOUTON FLOTTANT -->
+    <div class="floating-menu" id="floatingMenu">
+        <button class="floating-btn" id="floatingBtn">
+            <i class="fas fa-th"></i>
+        </button>
+        <div class="floating-options" id="floatingOptions">
+            <a href="acheter.html" class="floating-option">
+                <i class="fas fa-search"></i>
+                <span>Rechercher</span>
+            </a>
+            <a href="publier.html" class="floating-option">
+                <i class="fas fa-plus-circle"></i>
+                <span>Publier</span>
+            </a>
+            <a href="profil.html" class="floating-option">
+                <i class="fas fa-heart"></i>
+                <span>Favoris</span>
+            </a>
+            <a href="messagerie.html" class="floating-option">
+                <i class="fas fa-envelope"></i>
+                <span>Messages</span>
+            </a>
+            <a href="#" class="floating-option">
+                <i class="fas fa-headset"></i>
+                <span>Assistance</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

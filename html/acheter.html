@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acheter un bien immobilier en Côte d'Ivoire avec TVSM - Maisons, appartements, terrains">
+    <title>Acheter - TVSM</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>TVSM</span>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="acheter.html" class="nav-link active">Acheter</a>
+                    <a href="louer.html" class="nav-link">Louer</a>
+                    <a href="carte.html" class="nav-link">Carte</a>
+                    <a href="publier.html" class="nav-link btn-publish">
+                        <i class="fas fa-plus-circle"></i> Publier
+                    </a>
+                    <a href="messagerie.html" class="nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span class="notification-badge">3</span>
+                    </a>
+                    <a href="profil.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                    </a>
+                </nav>
+
+                <button class="burger-menu" id="burgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <nav class="nav-mobile" id="mobileNav">
+            <a href="index.html" class="mobile-link">
+                <i class="fas fa-home"></i> Accueil
+            </a>
+            <a href="acheter.html" class="mobile-link">
+                <i class="fas fa-shopping-cart"></i> Acheter
+            </a>
+            <a href="louer.html" class="mobile-link">
+                <i class="fas fa-key"></i> Louer
+            </a>
+            <a href="carte.html" class="mobile-link">
+                <i class="fas fa-map-marked-alt"></i> Carte
+            </a>
+            <a href="publier.html" class="mobile-link">
+                <i class="fas fa-plus-circle"></i> Publier une annonce
+            </a>
+            <a href="messagerie.html" class="mobile-link">
+                <i class="fas fa-envelope"></i> Messages <span class="badge-mobile">3</span>
+            </a>
+            <a href="profil.html" class="mobile-link">
+                <i class="fas fa-user-circle"></i> Mon profil
+            </a>
+            <a href="#" class="mobile-link">
+                <i class="fas fa-headset"></i> Support
+            </a>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-shopping-cart"></i> Acheter un bien immobilier</h1>
+            <p>Trouvez la maison, l'appartement ou le terrain de vos rêves en Côte d'Ivoire</p>
+        </div>
+    </section>
+
+    <!-- FILTRES ET RÉSULTATS -->
+    <section class="listings-section">
+        <div class="container">
+            <div class="listings-layout">
+                <!-- SIDEBAR FILTRES -->
+                <aside class="filters-sidebar">
+                    <div class="filters-header">
+                        <h3><i class="fas fa-filter"></i> Filtres</h3>
+                        <button class="btn-reset">Réinitialiser</button>
+                    </div>
+
+                    <form class="filters-form">
+                        <!-- Type de bien -->
+                        <div class="filter-group">
+                            <label class="filter-label">Type de bien</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="type" value="maison" checked>
+                                    <span>🏠 Maison</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="type" value="appartement" checked>
+                                    <span>🏢 Appartement</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="type" value="terrain" checked>
+                                    <span>🌍 Terrain</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="type" value="immeuble">
+                                    <span>🏬 Immeuble</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="type" value="villa">
+                                    <span>🏘️ Villa</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Prix -->
+                        <div class="filter-group">
+                            <label class="filter-label">Budget (FCFA)</label>
+                            <div class="price-inputs">
+                                <input type="number" class="input-text" placeholder="Min" name="prix-min">
+                                <span>à</span>
+                                <input type="number" class="input-text" placeholder="Max" name="prix-max">
+                            </div>
+                        </div>
+
+                        <!-- Ville -->
+                        <div class="filter-group">
+                            <label class="filter-label">Ville</label>
+                            <select class="input-select" name="ville">
+                                <option value="">Toutes les villes</option>
+                                <option value="abidjan">Abidjan</option>
+                                <option value="bouake">Bouaké</option>
+                                <option value="yamoussoukro">Yamoussoukro</option>
+                                <option value="san-pedro">San-Pédro</option>
+                                <option value="korhogo">Korhogo</option>
+                                <option value="daloa">Daloa</option>
+                            </select>
+                        </div>
+
+                        <!-- Quartier -->
+                        <div class="filter-group">
+                            <label class="filter-label">Quartier</label>
+                            <input type="text" class="input-text" placeholder="Ex: Cocody, Plateau..." name="quartier">
+                        </div>
+
+                        <!-- Nombre de pièces -->
+                        <div class="filter-group">
+                            <label class="filter-label">Chambres minimum</label>
+                            <select class="input-select" name="chambres">
+                                <option value="">Toutes</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                                <option value="5">5+</option>
+                            </select>
+                        </div>
+
+                        <!-- Surface -->
+                        <div class="filter-group">
+                            <label class="filter-label">Surface (m²)</label>
+                            <div class="price-inputs">
+                                <input type="number" class="input-text" placeholder="Min" name="surface-min">
+                                <span>à</span>
+                                <input type="number" class="input-text" placeholder="Max" name="surface-max">
+                            </div>
+                        </div>
+
+                        <!-- Options supplémentaires -->
+                        <div class="filter-group">
+                            <label class="filter-label">Options</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="option" value="verifie">
+                                    <span>✅ Annonces vérifiées</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="option" value="recent">
+                                    <span>🆕 Publiées récemment</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="option" value="photo">
+                                    <span>📸 Avec photos</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-search"></i> Appliquer les filtres
+                        </button>
+                    </form>
+                </aside>
+
+                <!-- RÉSULTATS -->
+                <div class="listings-content">
+                    <!-- Barre d'outils -->
+                    <div class="listings-toolbar">
+                        <div class="results-count">
+                            <strong>47 annonces</strong> correspondent à votre recherche
+                        </div>
+                        <div class="sort-options">
+                            <label>Trier par:</label>
+                            <select class="input-select">
+                                <option value="recent">Plus récentes</option>
+                                <option value="prix-asc">Prix croissant</option>
+                                <option value="prix-desc">Prix décroissant</option>
+                                <option value="surface-desc">Surface (grande à petite)</option>
+                            </select>
+                        </div>
+                        <button class="btn-toggle-view">
+                            <i class="fas fa-th"></i>
+                        </button>
+                    </div>
+
+                    <!-- Liste des annonces -->
+                    <div class="listings-grid">
+                        <!-- Annonce 1 -->
+                        <article class="listing-card">
+                            <div class="listing-image">
+                                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600" alt="Villa moderne">
+                                <div class="listing-badge verified">
+                                    <i class="fas fa-shield-alt"></i> Vérifié
+                                </div>
+                                <button class="btn-favorite">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="listing-content">
+                                <div class="listing-type">🏠 Maison • Vente</div>
+                                <h3 class="listing-title">Villa moderne à Cocody</h3>
+                                <div class="listing-features">
+                                    <span><i class="fas fa-bed"></i> 4 chambres</span>
+                                    <span><i class="fas fa-bath"></i> 3 salles de bain</span>
+                                    <span><i class="fas fa-ruler-combined"></i> 250m²</span>
+                                </div>
+                                <div class="listing-location">
+                                    <i class="fas fa-map-marker-alt"></i> Cocody, Abidjan
+                                </div>
+                                <div class="listing-footer">
+                                    <div class="listing-price">85 000 000 FCFA</div>
+                                    <a href="detail-annonce.html" class="btn btn-view">Voir</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Annonce 2 -->
+                        <article class="listing-card">
+                            <div class="listing-image">
+                                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600" alt="Terrain">
+                                <div class="listing-badge verified">
+                                    <i class="fas fa-shield-alt"></i> Vérifié
+                                </div>
+                                <button class="btn-favorite active">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="listing-content">
+                                <div class="listing-type">🌍 Terrain • Vente</div>
+                                <h3 class="listing-title">Terrain viabilisé 500m²</h3>
+                                <div class="listing-features">
+                                    <span><i class="fas fa-ruler-combined"></i> 500m²</span>
+                                    <span><i class="fas fa-check-circle"></i> Titre foncier</span>
+                                </div>
+                                <div class="listing-location">
+                                    <i class="fas fa-map-marker-alt"></i> Bingerville, Abidjan
+                                </div>
+                                <div class="listing-footer">
+                                    <div class="listing-price">12 000 000 FCFA</div>
+                                    <a href="detail-annonce.html" class="btn btn-view">Voir</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Annonce 3 -->
+                        <article class="listing-card">
+                            <div class="listing-image">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Immeuble">
+                                <div class="listing-badge verified">
+                                    <i class="fas fa-shield-alt"></i> Vérifié
+                                </div>
+                                <button class="btn-favorite">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="listing-content">
+                                <div class="listing-type">🏬 Immeuble • Vente</div>
+                                <h3 class="listing-title">Immeuble R+2 rentable</h3>
+                                <div class="listing-features">
+                                    <span><i class="fas fa-building"></i> 6 appartements</span>
+                                    <span><i class="fas fa-ruler-combined"></i> 450m²</span>
+                                </div>
+                                <div class="listing-location">
+                                    <i class="fas fa-map-marker-alt"></i> Koumassi, Abidjan
+                                </div>
+                                <div class="listing-footer">
+                                    <div class="listing-price">180 000 000 FCFA</div>
+                                    <a href="detail-annonce.html" class="btn btn-view">Voir</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Annonce 4 -->
+                        <article class="listing-card">
+                            <div class="listing-image">
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600" alt="Belle maison">
+                                <div class="listing-badge">
+                                    <i class="fas fa-tag"></i> Nouveau
+                                </div>
+                                <button class="btn-favorite">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="listing-content">
+                                <div class="listing-type">🏠 Maison • Vente</div>
+                                <h3 class="listing-title">Belle résidence avec piscine</h3>
+                                <div class="listing-features">
+                                    <span><i class="fas fa-bed"></i> 5 chambres</span>
+                                    <span><i class="fas fa-bath"></i> 4 salles de bain</span>
+                                    <span><i class="fas fa-ruler-combined"></i> 320m²</span>
+                                </div>
+                                <div class="listing-location">
+                                    <i class="fas fa-map-marker-alt"></i> Riviera Golf, Abidjan
+                                </div>
+                                <div class="listing-footer">
+                                    <div class="listing-price">125 000 000 FCFA</div>
+                                    <a href="detail-annonce.html" class="btn btn-view">Voir</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Annonce 5 -->
+                        <article class="listing-card">
+                            <div class="listing-image">
+                                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600" alt="Appartement">
+                                <button class="btn-favorite">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="listing-content">
+                                <div class="listing-type">🏢 Appartement • Vente</div>
+                                <h3 class="listing-title">Appartement 3 pièces rénové</h3>
+                                <div class="listing-features">
+                                    <span><i class="fas fa-bed"></i> 2 chambres</span>
+                                    <span><i class="fas fa-bath"></i> 2 salles de bain</span>
+                                    <span><i class="fas fa-ruler-combined"></i> 85m²</span>
+                                </div>
+                                <div class="listing-location">
+                                    <i class="fas fa-map-marker-alt"></i> Plateau, Abidjan
+                                </div>
+                                <div class="listing-footer">
+                                    <div class="listing-price">42 000 000 FCFA</div>
+                                    <a href="detail-annonce.html" class="btn btn-view">Voir</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Annonce 6 -->
+                        <article class="listing-card">
+                            <div class="listing-image">
+                                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600" alt="Maison familiale">
+                                <div class="listing-badge verified">
+                                    <i class="fas fa-shield-alt"></i> Vérifié
+                                </div>
+                                <button class="btn-favorite">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="listing-content">
+                                <div class="listing-type">🏠 Maison • Vente</div>
+                                <h3 class="listing-title">Maison familiale spacieuse</h3>
+                                <div class="listing-features">
+                                    <span><i class="fas fa-bed"></i> 4 chambres</span>
+                                    <span><i class="fas fa-bath"></i> 2 salles de bain</span>
+                                    <span><i class="fas fa-ruler-combined"></i> 180m²</span>
+                                </div>
+                                <div class="listing-location">
+                                    <i class="fas fa-map-marker-alt"></i> Marcory, Abidjan
+                                </div>
+                                <div class="listing-footer">
+                                    <div class="listing-price">55 000 000 FCFA</div>
+                                    <a href="detail-annonce.html" class="btn btn-view">Voir</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="btn-page disabled">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="btn-page active">1</button>
+                        <button class="btn-page">2</button>
+                        <button class="btn-page">3</button>
+                        <button class="btn-page">4</button>
+                        <span class="page-dots">...</span>
+                        <button class="btn-page">12</button>
+                        <button class="btn-page">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-home"></i>
+                        <span>TVSM</span>
+                    </div>
+                    <p class="footer-slogan">L'immobilier en toute confiance</p>
+                    <p class="footer-description">Plateforme immobilière pensée pour la Côte d'Ivoire</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="acheter.html">Acheter</a></li>
+                        <li><a href="louer.html">Louer</a></li>
+                        <li><a href="publier.html">Publier une annonce</a></li>
+                        <li><a href="carte.html">Carte des biens</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>À propos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous ?</a></li>
+                        <li><a href="#">Notre mission</a></li>
+                        <li><a href="#">Sécurité & confiance</a></li>
+                        <li><a href="#">Devenir partenaire</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Règles de publication</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@tvsm.ci</li>
+                        <li><i class="fas fa-phone"></i> +225 07 00 00 00 00</li>
+                        <li><i class="fas fa-clock"></i> Lun-Sam: 8h-18h</li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TVSM - Tous droits réservés | Annonces vérifiées 🛡️</p>
+                <div class="footer-badges">
+                    <span class="badge-ci">🇨🇮 Fait en Côte d'Ivoire</span>
+                    <span class="badge-africa">🌍 Bientôt en Afrique</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOUTON FLOTTANT -->
+    <div class="floating-menu" id="floatingMenu">
+        <button class="floating-btn" id="floatingBtn">
+            <i class="fas fa-th"></i>
+        </button>
+        <div class="floating-options" id="floatingOptions">
+            <a href="acheter.html" class="floating-option">
+                <i class="fas fa-search"></i>
+                <span>Rechercher</span>
+            </a>
+            <a href="publier.html" class="floating-option">
+                <i class="fas fa-plus-circle"></i>
+                <span>Publier</span>
+            </a>
+            <a href="profil.html" class="floating-option">
+                <i class="fas fa-heart"></i>
+                <span>Favoris</span>
+            </a>
+            <a href="messagerie.html" class="floating-option">
+                <i class="fas fa-envelope"></i>
+                <span>Messages</span>
+            </a>
+            <a href="#" class="floating-option">
+                <i class="fas fa-headset"></i>
+                <span>Assistance</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
